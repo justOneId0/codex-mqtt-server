@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: codex-mqtt-server
+  main:
+    web-application-type: none
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      database: 0
+
+broker:
+  host: 0.0.0.0
+  port: 1883
+  connect-timeout-seconds: 15
+  idle-scan-interval-millis: 1000
+  max-payload-bytes: 1048576
+  allow-anonymous: false
+  username: admin
+  password: "123456"
+
+logging:
+  level:
+    com.example.mqttserver: INFO
